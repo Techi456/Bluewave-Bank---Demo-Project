@@ -1,0 +1,191 @@
+/* FONT */
+body, input, button {
+    font-family: 'Inter', sans-serif;
+}
+
+/* SFONDO */
+body.app {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #061a2e, #0a2f52);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* TITOLO */
+.title {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    text-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* BOX */
+.box {
+    background: rgba(255, 255, 255, 0.10);
+    backdrop-filter: blur(14px);
+    padding: 30px;
+    border-radius: 18px;
+    width: 350px;
+    box-sizing: border-box; /* 🔥 evita sbavature */
+    box-shadow: 0 10px 35px rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.15);
+    animation: fadeIn 0.4s ease;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0 18px;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+    font-size: 15px;
+    background: rgba(255,255,255,0.18);
+    color: white;
+    transition: 0.2s;
+    box-sizing: border-box; /* 🔥 evita overflow */
+}
+
+input::placeholder {
+    color: #dcdcdc;
+}
+
+input:focus {
+    background: rgba(255,255,255,0.28);
+}
+
+/* BOTTONI */
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #1e90ff, #4aa3ff);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.25s;
+    font-weight: 600;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(30,144,255,0.4);
+}
+
+/* LOGOUT */
+.logout {
+    background: linear-gradient(135deg, #ff4d4d, #ff6b6b);
+}
+
+.logout:hover {
+    box-shadow: 0 6px 18px rgba(255,77,77,0.4);
+}
+
+/* LISTE */
+ul {
+    padding-left: 0;
+    list-style: none;
+    text-align: left;
+    margin-top: 10px;
+}
+
+li {
+    background: rgba(255,255,255,0.12);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ANIMAZIONE */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.admin-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.admin-buttons button {
+    flex: 1;
+}
+
+.admin-section {
+    margin-top: 20px;
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 40px; /* spazio per l’icona */
+}
+
+.toggle-eye {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    opacity: 0.7;
+    transition: 0.2s;
+}
+
+.toggle-eye:hover {
+    opacity: 1;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 42px; /* spazio per il bottone */
+    box-sizing: border-box;
+}
+
+.toggle-eye-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffffcc;
+}
+
+.toggle-eye-btn:hover {
+    color: #ffffff;
+}
+
+}

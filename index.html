@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueWave Bank</title>
+    <meta name="theme-color" content="#07203a">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="app">
+
+    <h1 class="title">BlueWave Bank</h1>
+
+    <!-- LOGIN -->
+    <div id="login-box" class="box">
+        <h2>Accedi</h2>
+        <input id="username" type="text" placeholder="Username">
+        <input id="password" type="password" placeholder="Password">
+        <button onclick="login()">Entra</button>
+    </div>
+
+    <!-- PANNELLO UTENTE -->
+    <div id="user-panel" class="box hidden">
+        <h2 id="user-name"></h2>
+        <p>Saldo: <span id="user-saldo"></span> €</p>
+
+        <h3>Invia denaro</h3>
+        <input id="send-to" type="text" placeholder="Destinatario">
+        <input id="send-amount" type="number" placeholder="Importo">
+        <button onclick="sendMoney()">Invia</button>
+
+        <h3>Movimenti</h3>
+        <ul id="user-movimenti"></ul>
+
+        <button class="logout" onclick="logout()">Esci</button>
+    </div>
+
+    <!-- PANNELLO ADMIN -->
+<div id="admin-panel" class="box hidden">
+    <h2>Area Admin</h2>
+
+    <!-- Pulsanti -->
+    <div class="admin-buttons">
+        <button onclick="showAdminSection('send')">Invia Soldi</button>
+        <button onclick="showAdminSection('create')">Crea Utenti</button>
+    </div>
+
+    <!-- Sezione INVIA SOLDI -->
+    <div id="admin-send" class="admin-section hidden">
+        <h3>Invia denaro</h3>
+        <input id="admin-send-to" type="text" placeholder="Destinatario (ID)">
+        <input id="admin-send-amount" type="number" placeholder="Importo">
+        <button onclick="adminSendMoney()">Invia</button>
+    </div>
+
+    <!-- Sezione CREA UTENTE -->
+    <div id="admin-create" class="admin-section hidden">
+        <h3>Crea nuovo utente</h3>
+        <input id="new-username" type="text" placeholder="ID documento">
+        <input id="new-nome" type="text" placeholder="Nome">
+        <input id="new-cognome" type="text" placeholder="Cognome">
+        <input id="new-telefono" type="text" placeholder="Telefono">
+        <input id="new-saldo" type="number" placeholder="Saldo iniziale">
+        <input id="new-password" type="text" placeholder="Password">
+        <button onclick="createUser()">Crea utente</button>
+    </div>
+
+    <h3>Lista utenti</h3>
+    <ul id="admin-users"></ul>
+
+    <button class="logout" onclick="logout()">Esci</button>
+</div>
+
+    <!-- 🔥 SCRIPT FIREBASE (OBBLIGATORI) -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+    <!-- IL TUO SCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
